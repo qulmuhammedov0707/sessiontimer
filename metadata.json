@@ -1,0 +1,7 @@
+{
+  "name": "Session Timer by Komil Qulmuxamedov",
+  "description": "Floating timer for Chrome/Firefox/Steam/Discord. Session Timer is one of my first extension, so sorry for faults.",
+  "uuid": "sessiontimer@komil",
+  "shell-version": ["46", "47", "48"],
+  "version": 1
+}
